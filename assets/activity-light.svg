@@ -14,28 +14,28 @@
   <text x="28" y="115.5" class="axis" text-anchor="end">642</text>
   <line x1="34" x2="324" y1="58.0" y2="58.0" stroke="#EAEEF2"/>
   <text x="28" y="61.5" class="axis" text-anchor="end">1283</text>
-  <rect x="38.6" y="158.0" width="15.0" height="8.0" rx="2" fill="#0969DA"><title>Dec: 95</title></rect>
-  <text x="46.1" y="180" class="axis" text-anchor="middle">D</text>
-  <rect x="62.8" y="151.7" width="15.0" height="14.3" rx="2" fill="#0969DA"><title>Jan: 170</title></rect>
-  <text x="70.3" y="180" class="axis" text-anchor="middle">J</text>
-  <rect x="86.9" y="147.7" width="15.0" height="18.3" rx="2" fill="#0969DA"><title>Feb: 217</title></rect>
-  <text x="94.4" y="180" class="axis" text-anchor="middle">F</text>
-  <rect x="111.1" y="151.7" width="15.0" height="14.3" rx="2" fill="#0969DA"><title>Mar: 170</title></rect>
-  <text x="118.6" y="180" class="axis" text-anchor="middle">M</text>
-  <rect x="135.3" y="151.7" width="15.0" height="14.3" rx="2" fill="#0969DA"><title>Apr: 170</title></rect>
-  <text x="142.8" y="180" class="axis" text-anchor="middle">A</text>
-  <rect x="159.4" y="157.9" width="15.0" height="8.1" rx="2" fill="#0969DA"><title>May: 96</title></rect>
-  <text x="166.9" y="180" class="axis" text-anchor="middle">M</text>
-  <rect x="183.6" y="146.6" width="15.0" height="19.4" rx="2" fill="#0969DA"><title>Jun: 231</title></rect>
+  <rect x="38.6" y="151.7" width="15.0" height="14.3" rx="2" fill="#0969DA"><title>Jan: 170</title></rect>
+  <text x="46.1" y="180" class="axis" text-anchor="middle">J</text>
+  <rect x="62.8" y="147.7" width="15.0" height="18.3" rx="2" fill="#0969DA"><title>Feb: 217</title></rect>
+  <text x="70.3" y="180" class="axis" text-anchor="middle">F</text>
+  <rect x="86.9" y="151.7" width="15.0" height="14.3" rx="2" fill="#0969DA"><title>Mar: 170</title></rect>
+  <text x="94.4" y="180" class="axis" text-anchor="middle">M</text>
+  <rect x="111.1" y="151.7" width="15.0" height="14.3" rx="2" fill="#0969DA"><title>Apr: 170</title></rect>
+  <text x="118.6" y="180" class="axis" text-anchor="middle">A</text>
+  <rect x="135.3" y="157.9" width="15.0" height="8.1" rx="2" fill="#0969DA"><title>May: 96</title></rect>
+  <text x="142.8" y="180" class="axis" text-anchor="middle">M</text>
+  <rect x="159.4" y="146.6" width="15.0" height="19.4" rx="2" fill="#0969DA"><title>Jun: 231</title></rect>
+  <text x="166.9" y="180" class="axis" text-anchor="middle">J</text>
+  <rect x="183.6" y="143.7" width="15.0" height="22.3" rx="2" fill="#0969DA"><title>Jul: 265</title></rect>
   <text x="191.1" y="180" class="axis" text-anchor="middle">J</text>
-  <rect x="207.8" y="143.7" width="15.0" height="22.3" rx="2" fill="#0969DA"><title>Jul: 265</title></rect>
-  <text x="215.3" y="180" class="axis" text-anchor="middle">J</text>
-  <rect x="231.9" y="151.4" width="15.0" height="14.6" rx="2" fill="#0969DA"><title>Aug: 174</title></rect>
-  <text x="239.4" y="180" class="axis" text-anchor="middle">A</text>
-  <rect x="256.1" y="143.3" width="15.0" height="22.7" rx="2" fill="#0969DA"><title>Sep: 270</title></rect>
-  <text x="263.6" y="180" class="axis" text-anchor="middle">S</text>
-  <rect x="280.3" y="87.3" width="15.0" height="78.7" rx="2" fill="#0969DA"><title>Oct: 935</title></rect>
-  <text x="287.8" y="180" class="axis" text-anchor="middle">O</text>
-  <rect x="304.4" y="58.0" width="15.0" height="108.0" rx="2" fill="#0969DA"><title>Nov: 1283</title></rect>
-  <text x="311.9" y="180" class="axis" text-anchor="middle">N</text>
+  <rect x="207.8" y="151.4" width="15.0" height="14.6" rx="2" fill="#0969DA"><title>Aug: 174</title></rect>
+  <text x="215.3" y="180" class="axis" text-anchor="middle">A</text>
+  <rect x="231.9" y="143.3" width="15.0" height="22.7" rx="2" fill="#0969DA"><title>Sep: 270</title></rect>
+  <text x="239.4" y="180" class="axis" text-anchor="middle">S</text>
+  <rect x="256.1" y="87.3" width="15.0" height="78.7" rx="2" fill="#0969DA"><title>Oct: 935</title></rect>
+  <text x="263.6" y="180" class="axis" text-anchor="middle">O</text>
+  <rect x="280.3" y="58.0" width="15.0" height="108.0" rx="2" fill="#0969DA"><title>Nov: 1283</title></rect>
+  <text x="287.8" y="180" class="axis" text-anchor="middle">N</text>
+  <rect x="304.4" y="166.0" width="15.0" height="0.0" rx="2" fill="#0969DA"><title>Dec: 0</title></rect>
+  <text x="311.9" y="180" class="axis" text-anchor="middle">D</text>
 </svg>
